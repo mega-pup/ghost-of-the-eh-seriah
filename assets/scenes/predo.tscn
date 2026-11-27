@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cc7ne3dkd12rx"]
+
+[ext_resource type="Script" uid="uid://o7jl80ky2c0p" path="res://assets/scripts/predo.gd" id="1_2tj0h"]
+[ext_resource type="Texture2D" uid="uid://1kk6wcinrpiq" path="res://assets/sprites/npcs/predo.png" id="2_2tj0h"]
+[ext_resource type="PackedScene" uid="uid://cwmxlo7rewks1" path="res://assets/scenes/dialogue.tscn" id="3_qba4k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(119, 123)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_yf5fn"]
+
+[node name="Node2D" type="CharacterBody2D" unique_id=861408233]
+script = ExtResource("1_2tj0h")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2134033648]
+scale = Vector2(0.2, 0.2)
+texture = ExtResource("2_2tj0h")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=325827899]
+zoom = Vector2(1.5, 1.5)
+process_callback = 0
+position_smoothing_enabled = true
+
+[node name="Area2D" type="Area2D" parent="." unique_id=1517219474]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=1065043468]
+position = Vector2(-0.5, -0.5)
+shape = SubResource("RectangleShape2D_g4v7s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=497238595]
+shape = SubResource("RectangleShape2D_yf5fn")
+
+[node name="dialogue" parent="." unique_id=968157778 instance=ExtResource("3_qba4k")]
+offset_left = -384.0
+offset_top = -216.0
+offset_right = -384.0
+offset_bottom = -216.0
+
+[connection signal="area_entered" from="Area2D" to="." method="_on_area_2d_area_entered"]
+[connection signal="area_exited" from="Area2D" to="." method="_on_area_2d_area_exited"]

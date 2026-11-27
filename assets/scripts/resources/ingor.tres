@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="obj" format=3 uid="uid://wae6ky8mkcao"]
+
+[ext_resource type="Script" uid="uid://bvpvaq30o47ds" path="res://assets/scripts/resources/obj.gd" id="1_vfenx"]
+[ext_resource type="Texture2D" uid="uid://bpn0cy16xppfr" path="res://assets/sprites/npcs/ingor.png" id="2_sfv16"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_sfv16"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_sfv16")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[resource]
+script = ExtResource("1_vfenx")
+sprites = SubResource("SpriteFrames_sfv16")
+diag_name = "ingor"
+metadata/_custom_type_script = "uid://bvpvaq30o47ds"

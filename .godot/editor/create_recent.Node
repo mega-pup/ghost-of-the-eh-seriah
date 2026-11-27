@@ -1,0 +1,10 @@
+Sprite2D
+TextureRect
+ColorRect
+AnimatedSprite2D
+RichTextLabel
+CollisionShape2D
+Area2D
+Camera2D
+StaticBody2D
+CharacterBody2D

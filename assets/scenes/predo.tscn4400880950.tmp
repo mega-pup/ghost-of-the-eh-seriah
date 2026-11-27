@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://cc7ne3dkd12rx"]
+
+[ext_resource type="Script" uid="uid://o7jl80ky2c0p" path="res://assets/scripts/predo.gd" id="1_2tj0h"]
+[ext_resource type="Texture2D" uid="uid://5nvw624h7jkt" path="res://icon.svg" id="2_qba4k"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(119, 123)
+
+[node name="Node2D" type="CharacterBody2D" unique_id=861408233]
+script = ExtResource("1_2tj0h")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2134033648]
+texture = ExtResource("2_qba4k")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1322982449]
+position = Vector2(-0.5, -0.5)
+shape = SubResource("RectangleShape2D_g4v7s")

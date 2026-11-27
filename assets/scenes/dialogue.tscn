@@ -1,0 +1,67 @@
+[gd_scene format=3 uid="uid://cwmxlo7rewks1"]
+
+[ext_resource type="Script" uid="uid://boh03vbyuyqiq" path="res://assets/scripts/dialogue.gd" id="1_lspha"]
+[ext_resource type="Texture2D" uid="uid://q1ujabur1fa3" path="res://assets/sprites/dialogue_box.png" id="1_phdu8"]
+[ext_resource type="Texture2D" uid="uid://dryq7upm8k22c" path="res://assets/sprites/faces/predo.png" id="2_lspha"]
+[ext_resource type="Texture2D" uid="uid://066xgxt3rcx3" path="res://assets/sprites/faces/lama.png" id="4_iak48"]
+[ext_resource type="Texture2D" uid="uid://c1rfq372yj3nl" path="res://assets/sprites/faces/usxo.png" id="5_q4w7q"]
+[ext_resource type="Texture2D" uid="uid://by6y2mm24aqqg" path="res://assets/sprites/faces/ingor.png" id="6_802tc"]
+[ext_resource type="Texture2D" uid="uid://b1wrwis3m3ssf" path="res://assets/sprites/faces/brunoalxo.png" id="7_y1u5q"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_lspha")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_iak48")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_q4w7q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_802tc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_y1u5q")
+}],
+"loop": 1,
+"name": &"faces",
+"speed": 5.0
+}]
+
+[node name="dialogue" type="Control" unique_id=968157778]
+visible = false
+layout_mode = 3
+anchor_right = 0.66700006
+anchor_bottom = 0.66700006
+offset_right = -0.3840332
+offset_bottom = -0.21603394
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_lspha")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=34149656]
+position = Vector2(496.00003, 339.75)
+scale = Vector2(1.088, 0.29199997)
+texture = ExtResource("1_phdu8")
+
+[node name="text" type="RichTextLabel" parent="." unique_id=704989647]
+layout_mode = 0
+offset_left = 230.0
+offset_top = 259.0
+offset_right = 759.0
+offset_bottom = 382.0
+bbcode_enabled = true
+text = "lijlkdasdasasa"
+fit_content = true
+scroll_active = false
+autowrap_trim_flags = 0
+shortcut_keys_enabled = false
+justification_flags = 0
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=33763767]
+position = Vector2(110, 335)
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"faces"

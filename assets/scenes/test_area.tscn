@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://p1uepiat6es1"]
+
+[ext_resource type="PackedScene" uid="uid://hgyvtt32ys8g" path="res://assets/scenes/obj.tscn" id="1_dvfat"]
+[ext_resource type="PackedScene" uid="uid://cc7ne3dkd12rx" path="res://assets/scenes/predo.tscn" id="2_kunk8"]
+[ext_resource type="Resource" uid="uid://dtrq1eg3t04cy" path="res://assets/scripts/resources/test.tres" id="3_0d2sn"]
+[ext_resource type="Texture2D" uid="uid://dx7q0toxhw2xc" path="res://assets/sprites/backgrounds/saigaa.png" id="3_kunk8"]
+[ext_resource type="Resource" uid="uid://dapgopfsttui1" path="res://assets/scripts/resources/uszxo.tres" id="4_qus2j"]
+[ext_resource type="Resource" uid="uid://wae6ky8mkcao" path="res://assets/scripts/resources/ingor.tres" id="5_qus2j"]
+[ext_resource type="Resource" uid="uid://kgyksc38ygy1" path="res://assets/scripts/resources/bruno.tres" id="6_lcik3"]
+
+[node name="Node2D" type="Node2D" unique_id=218822674]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=130421330]
+position = Vector2(656, 305)
+texture = ExtResource("3_kunk8")
+
+[node name="obj" parent="." unique_id=1468855987 instance=ExtResource("1_dvfat")]
+data = ExtResource("3_0d2sn")
+
+[node name="obj2" parent="." unique_id=594152624 instance=ExtResource("1_dvfat")]
+position = Vector2(-118, 114)
+data = ExtResource("4_qus2j")
+
+[node name="obj3" parent="." unique_id=1533128721 instance=ExtResource("1_dvfat")]
+position = Vector2(498, 113)
+data = ExtResource("5_qus2j")
+
+[node name="obj4" parent="." unique_id=1292775856 instance=ExtResource("1_dvfat")]
+position = Vector2(784, 126)
+data = ExtResource("6_lcik3")
+
+[node name="Node2D" parent="." unique_id=861408233 instance=ExtResource("2_kunk8")]
+position = Vector2(189, 242)

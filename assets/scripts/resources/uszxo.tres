@@ -1,0 +1,20 @@
+[gd_resource type="Resource" script_class="obj" format=3 uid="uid://dapgopfsttui1"]
+
+[ext_resource type="Script" uid="uid://bvpvaq30o47ds" path="res://assets/scripts/resources/obj.gd" id="1_6uugt"]
+[ext_resource type="Texture2D" uid="uid://bsbmmm2upywl2" path="res://assets/sprites/npcs/heckler_usxzo.png" id="2_0jdur"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0jdur"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_0jdur")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[resource]
+script = ExtResource("1_6uugt")
+sprites = SubResource("SpriteFrames_0jdur")
+metadata/_custom_type_script = "uid://bvpvaq30o47ds"
